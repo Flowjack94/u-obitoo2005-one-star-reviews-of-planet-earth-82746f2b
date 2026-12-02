@@ -4,6 +4,7 @@ Writes a single one-line 1-star review of Planet Earth to
 ``<output_dir>/entry.txt`` (default ``/output``; override with the
 ``MAKEFUN_OUTPUT_DIR`` environment variable). The text is written with no
 trailing newline so the character count is exact: 155 characters, one line.
+Revised to clarify the entry: a weary traveller's complaint, filed and bitten.
 """
 
 import os
